@@ -1,0 +1,249 @@
+/* ── QUANT-X V2 — DARK PROFESSIONAL THEME ── */
+
+/* Import Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap');
+
+/* ── ROOT VARIABLES ── */
+:root {
+    --bg-primary:   #0d1117;
+    --bg-card:      #161b22;
+    --bg-hover:     #1c2128;
+    --border:       #30363d;
+    --text-primary: #e6edf3;
+    --text-muted:   #8b949e;
+    --green:        #3fb950;
+    --red:          #f85149;
+    --blue:         #58a6ff;
+    --purple:       #bc8cff;
+    --orange:       #ffa657;
+    --cyan:         #39d353;
+    --gold:         #e3b341;
+    --radius:       8px;
+    --radius-lg:    12px;
+    --shadow:       0 4px 24px rgba(0,0,0,0.5);
+}
+
+/* ── APP SHELL ── */
+.stApp {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* ── SIDEBAR ── */
+[data-testid="stSidebar"] {
+    background-color: var(--bg-card) !important;
+    border-right: 1px solid var(--border) !important;
+}
+[data-testid="stSidebar"] * {
+    color: var(--text-primary) !important;
+}
+[data-testid="stSidebarNav"] a {
+    border-radius: var(--radius) !important;
+    transition: background 0.2s !important;
+}
+[data-testid="stSidebarNav"] a:hover {
+    background: var(--bg-hover) !important;
+}
+
+/* ── METRIC CARDS ── */
+[data-testid="metric-container"] {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius-lg) !important;
+    padding: 16px !important;
+    box-shadow: var(--shadow) !important;
+    transition: transform 0.15s, border-color 0.15s !important;
+}
+[data-testid="metric-container"]:hover {
+    transform: translateY(-2px) !important;
+    border-color: var(--blue) !important;
+}
+[data-testid="stMetricValue"] {
+    font-size: 1.7rem !important;
+    font-weight: 700 !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    color: var(--text-primary) !important;
+}
+[data-testid="stMetricDelta"] {
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+}
+
+/* ── HEADINGS ── */
+h1, h2, h3, h4 {
+    color: var(--text-primary) !important;
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 600 !important;
+    letter-spacing: -0.02em !important;
+}
+h1 { font-size: 1.8rem !important; }
+h2 { font-size: 1.35rem !important; }
+
+/* ── BUTTONS ── */
+.stButton > button {
+    background: linear-gradient(135deg, #1f6feb, #388bfd) !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: var(--radius) !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    padding: 10px 20px !important;
+    transition: opacity 0.2s, transform 0.15s !important;
+    box-shadow: 0 2px 12px rgba(31,111,235,0.4) !important;
+}
+.stButton > button:hover {
+    opacity: 0.88 !important;
+    transform: translateY(-1px) !important;
+}
+.stButton > button:active {
+    transform: translateY(0) !important;
+}
+
+/* ── SELECTBOX / INPUT ── */
+.stSelectbox > div > div,
+.stTextInput > div > div > input,
+.stNumberInput > div > div > input {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius) !important;
+    color: var(--text-primary) !important;
+}
+.stSelectbox > div > div:hover,
+.stTextInput > div > div > input:focus {
+    border-color: var(--blue) !important;
+}
+
+/* ── DATAFRAME / TABLE ── */
+.stDataFrame {
+    border-radius: var(--radius-lg) !important;
+    overflow: hidden !important;
+    border: 1px solid var(--border) !important;
+}
+[data-testid="stDataFrame"] th {
+    background: var(--bg-hover) !important;
+    color: var(--text-muted) !important;
+    font-size: 0.78rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.06em !important;
+    font-weight: 600 !important;
+}
+[data-testid="stDataFrame"] td {
+    background: var(--bg-card) !important;
+    color: var(--text-primary) !important;
+    font-family: 'JetBrains Mono', monospace !important;
+    font-size: 0.85rem !important;
+}
+[data-testid="stDataFrame"] tr:hover td {
+    background: var(--bg-hover) !important;
+}
+
+/* ── TABS ── */
+.stTabs [data-baseweb="tab-list"] {
+    background: var(--bg-card) !important;
+    border-radius: var(--radius) !important;
+    padding: 4px !important;
+    gap: 4px !important;
+    border-bottom: 1px solid var(--border) !important;
+}
+.stTabs [data-baseweb="tab"] {
+    color: var(--text-muted) !important;
+    font-weight: 500 !important;
+    border-radius: 6px !important;
+    padding: 8px 16px !important;
+    transition: background 0.15s !important;
+}
+.stTabs [aria-selected="true"] {
+    background: var(--bg-hover) !important;
+    color: var(--blue) !important;
+    font-weight: 600 !important;
+}
+
+/* ── SIGNAL BADGES ── */
+.signal-buy {
+    background: rgba(63,185,80,0.15) !important;
+    color: var(--green) !important;
+    border: 1px solid var(--green) !important;
+    border-radius: 20px !important;
+    padding: 2px 10px !important;
+    font-weight: 700 !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.05em !important;
+}
+.signal-sell {
+    background: rgba(248,81,73,0.15) !important;
+    color: var(--red) !important;
+    border: 1px solid var(--red) !important;
+    border-radius: 20px !important;
+    padding: 2px 10px !important;
+    font-weight: 700 !important;
+    font-size: 0.8rem !important;
+}
+.signal-hold {
+    background: rgba(255,166,87,0.12) !important;
+    color: var(--orange) !important;
+    border: 1px solid var(--orange) !important;
+    border-radius: 20px !important;
+    padding: 2px 10px !important;
+    font-weight: 700 !important;
+    font-size: 0.8rem !important;
+}
+
+/* ── INFO / SUCCESS / WARNING BOXES ── */
+.stInfo, .stSuccess, .stWarning, .stError {
+    border-radius: var(--radius) !important;
+    border-left-width: 4px !important;
+}
+.stInfo    { background: rgba(88,166,255,0.08)  !important; border-color: var(--blue)   !important; }
+.stSuccess { background: rgba(63,185,80,0.08)   !important; border-color: var(--green)  !important; }
+.stWarning { background: rgba(255,166,87,0.08)  !important; border-color: var(--orange) !important; }
+.stError   { background: rgba(248,81,73,0.08)   !important; border-color: var(--red)    !important; }
+
+/* ── SLIDER ── */
+.stSlider [data-baseweb="slider"] div[role="slider"] {
+    background: var(--blue) !important;
+    border-color: var(--blue) !important;
+}
+
+/* ── SPINNER ── */
+.stSpinner > div {
+    border-top-color: var(--blue) !important;
+}
+
+/* ── DIVIDER ── */
+hr { border-color: var(--border) !important; }
+
+/* ── RADIO / CHECKBOX ── */
+.stRadio > div, .stCheckbox > div {
+    color: var(--text-primary) !important;
+}
+
+/* ── EXPANDER ── */
+.streamlit-expanderHeader {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: var(--radius) !important;
+    color: var(--text-primary) !important;
+    font-weight: 600 !important;
+}
+
+/* ── PROGRESS BAR ── */
+.stProgress > div > div {
+    background: linear-gradient(90deg, var(--blue), var(--purple)) !important;
+    border-radius: 99px !important;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar       { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* ── HIDE DEFAULT STREAMLIT CRUFT ── */
+#MainMenu, footer, [data-testid="stToolbar"] { visibility: hidden !important; }
+
+/* ── PLOTLY CHART CONTAINERS ── */
+.js-plotly-plot {
+    border-radius: var(--radius-lg) !important;
+    overflow: hidden !important;
+}
